@@ -1,0 +1,68 @@
+# General
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.generated_plugin_registrant.dart
+.pub/
+.pub-cache/
+
+# Build outputs
+build/
+**/build/
+
+# Android/Gradle
+.gradle/
+**/.gradle/
+**/android/.gradle/
+.gradle_cache/
+android/local.properties
+local.properties
+
+# iOS
+Pods/
+**/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/ServiceDefinitions.json
+
+# Xcode
+*.xcworkspace
+*.xcuserdata/
+
+# Misc
+*.tmp
+*.swp
+*.swo
+
+# Generated files (optional)
+# Keep pubspec.lock for apps; uncomment to ignore if desired
+# pubspec.lock
+
+# Android files that may contain local secrets
+**/android/app/*.keystore
+
+# Coverage
+/coverage/
+
+# Documentation output
+**/doc/api/
+
+# Keep track of last build id
+**/ios/Flutter/.last_build_id
