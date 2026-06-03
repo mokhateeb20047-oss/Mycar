@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "45389161850",
+    "project_id": "my-car-rental-37ebb",
+    "storage_bucket": "my-car-rental-37ebb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:45389161850:android:96863d9a1e76567f5c62c3",
+        "android_client_info": {
+          "package_name": "com.unidrive.mycar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA424Zw_HTeVf-WFiLJUskKWj3GEPeCsGs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
